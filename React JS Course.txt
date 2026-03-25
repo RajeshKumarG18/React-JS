@@ -1,0 +1,89 @@
+>> React JS Full Course with Project From Basic To Advanced:
+
+
+>> Agenda:
+1. How to install Node.js, after installing Node.js
+2. You will get two things 'NPM' ---> Manager and 'NPX' ---> Execute
+3. Using 'NPM' and 'NPX' you can 'Create A React Project'
+4. And you will learn inside the React project, how to make Components, and how to handle 'Props Handling'
+5. Next, inside React JS, learn how to install 'Third party packages' and use it, like 'Bootstrap 5', 'Font Awesome', 'Tailwind CSS' and installing a library called Axus and learn to use it
+6. Inside React Project, you will learn, using the API's how to bring the data, how to use the 'Use Effect', and how to use the 'Use State' to the data to again re render to the components using 'Use State'
+7. Using React JS, you will be making UI
+8. React JS is for Front-End developer
+9. Inside React JS, you will learn how to do'Routing'
+
+
+
+
+
+>> The Learning Process Starts:
+
+
+
+
+Step 1: What is React JS?
+Answer: 1. It is a JavaScript library, and library works as how much is its task like a single task.
+        2. The library is for building user interface.
+        3. It is used for Single Page Application. And Single Page Application helps to get fast data, and route and url and data will change.
+        4. And create user interface from components.
+        5. Using React, we can create webpages, web applications.
+        6. Mostly, the websites are created using React JS only.
+        7. Developed by 'Facebook' and maintained by 'Facebook'
+        8. React is used in 70%, compared to Angular and View.
+        9. React is most popular, and as light weight for your website like it keeps the speed good for your website.
+        10. Using React, the user expierience will be good, because it can help in reload of website as fast.
+        11. The React is popular and lightweight to increase the speed of a website.
+        12. When we build a website using the React, then the user expierience will be good.
+        13. The React will work for getting the data faster and loads the data faster.
+        14. The React is easy to learn, because the React uses JavaScript to run.
+        15. The React has large community for the support.
+
+
+>> Frameworks means combination of library.
+>> If the full website is reloading, that means it has been created using .php files.
+>> And in Single Page Application, the page will not be refresh.
+
+
+
+
+Step 2: How One page website works?
+Answer: When you click on any particular menu, it will scroll down and stop in the section.
+
+
+
+
+Step 3: How Multiple page website works?
+Answer: 1. When you click on any page, it will refresh the page and with a new request the data will be presented.
+
+
+
+
+Step 4: React works in Single Page Application.
+
+
+
+
+Step 5: What are components?
+Answer: 1. It is a piece of a website.
+        2. It is common and can be used multiple times and can be call multiple times.
+        3. React works as components based.
+
+
+
+
+Step 6: Why the data in React is faster?
+Answer: There are types of DOM's:
+                                 1. Real DOM:
+
+                                 2. Virtual DOM:
+                                                >> React Use Virtual DOM.
+                                                >> Virtual DOM updates only the requied list.
+
+                                3. Actual DOM:
+                                              >> 
+
+
+Note: Before learning React JS, you should be good/learn in JavaScript.
+
+
+7. 
